@@ -103,15 +103,6 @@ university-management-system/
 
 ---
 
-## 🐛 Bug Fixes (from original version)
-
-- **Enrollment menu** was calling `add_student()` and `delete_student()` instead of `add_enrollment()` and `delete_enrollment()`
-- **Update Enrollment** function existed but was missing from the menu — now added
-- **Hard-coded server name** replaced with a configurable variable at the top of the file
-- **Connection errors** now show a helpful message instead of crashing silently
-
----
-
 ## 👨‍💻 Author
 
 **Hamza Khan**
